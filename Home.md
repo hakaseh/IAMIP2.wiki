@@ -2,7 +2,7 @@ Welcome to the IAMIP2 wiki!
 
 # How to download the output of the IAMIP2 projection runs
 
-If you are an NCI user, the dataset is available at `TBD`.
+If you are an NCI user, the dataset is available at `/g/data/ks32/CLEX_Data/ACCESS-OM2_IAMIP2_historical/v1-0/`.
 
 If you are not an NCI user, you can download the dataset using `wget`. Below is an example for the historical run (modified from [this method](https://github.com/hakaseh/prep_iamip2_forcing/wiki#how-to-download-the-atmospheric-forcing-dataset-for-the-iamip2-projection-runs); see the link for detail):
  
